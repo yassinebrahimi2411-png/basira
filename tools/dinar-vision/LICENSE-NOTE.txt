@@ -1,0 +1,1 @@
+MIT (dinar-vision, as declared in its package.json)

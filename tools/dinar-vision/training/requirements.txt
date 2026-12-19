@@ -1,0 +1,5 @@
+ultralytics>=8.3
+onnx
+onnxruntime
+numpy
+pillow
